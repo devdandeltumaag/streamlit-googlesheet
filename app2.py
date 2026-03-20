@@ -15,7 +15,7 @@ def connect_to_gsheet(creds_json,spreadsheet_name,sheet_name):
     return spreadsheet.worksheet(sheet_name)
 
 # Google Sheet credentials file
-SPREADSHEET_NAME = 'Streamlit'
+SPREADSHEET_NAME = 'TechLever-streamlit'
 SHEET_NAME = 'Tasks'
 CREDENTIALS_FILE = './credentials.json'
 

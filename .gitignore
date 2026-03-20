@@ -1,1 +1,3 @@
-credentials.json
+echo "credentials.json" >> .gitignore
+echo "venv/" >> .gitignore
+echo ".env" >> .gitignore
